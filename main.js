@@ -35,7 +35,7 @@ document.addEventListener("DOMContentLoaded", () => {
     renderAllBlogsPage();
     renderBlogDetailPage();
     setupContactForm();
-    syncGitHubDates();
+    //syncGitHubDates();
 });
 
 function injectBrandLogos() {
@@ -382,17 +382,25 @@ function renderBlogDetailPage() {
     `;
 }
 
+
 function setupContactForm() {
     const form = document.getElementById("portfolio-contact-form");
     if (!form) return;
+
     form.addEventListener("submit", (e) => {
         e.preventDefault();
+
         const name = form.querySelector('[name="name"]').value;
-        const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
-        const body = encodeURIComponent(form.querySelector('[name="message"]').value);
-        window.location.href = `mailto:shofiullahsaymon@gmail.com?subject=${subject}&body=${body}`;
+        const email = form.querySelector('[name="email"]').value;
+        const subject = form.querySelector('[name="subject"]').value;
+        const message = form.querySelector('[name="message"]').value;
+
+        const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+
+        window.location.href = `mailto:shofiullahsaymon@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
 }
+
 /* ==========================================================================
    CUSTOM CURSOR TRACKER & HOVER STATES (AUTO-INJECT + EVENT DELEGATION)
    ========================================================================== */

@@ -17,7 +17,7 @@ const SITE_DATA = {
         linkedin: "https://www.linkedin.com/in/km-shofiullah-saymon-899b64227",
         facebook: "https://www.facebook.com/kmshofiullah.saymon.5",
         photographyPage: "https://www.facebook.com/profile.php?id=61581383651911",
-        cvFile: "KM_Shofiullah_Saymon_CV.pdf",
+        cvFile: "cv.pdf",
         aboutPhoto: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85"
     },
 
@@ -47,6 +47,30 @@ const SITE_DATA = {
             liveUrl: null
         },
         {
+            id: "agricultural-duck-robot",
+            number: "06",
+            title: "Autonomous Agricultural Duck Robot",
+            category: "academic",
+            categoryLabel: "Robotics & Embedded",
+            featured: false,
+            date: "2025",
+            image: "images\\Duck_robot.png",
+            imageAlt: "Arduino microcontroller hardware circuit and robotics sensors",
+            badge: "HARDWARE • ARDUINO",
+            summary: "An Arduino-powered field robotics prototype inspired by sustainable rice-paddy weeding concepts, integrating ultrasonic obstacle avoidance and motor control.",
+            problem: "Manual weed control and chemical herbicide usage in rice paddies are labor-intensive and ecologically harmful to local soil and water systems.",
+            solution: "Designed a low-cost hardware prototype using Arduino microcontrollers, ultrasonic ranging sensors, and L298N dual H-bridge motor drivers to navigate between crop rows.",
+            features: [
+                "Real-time obstacle detection and row navigation via HC-SR04 ultrasonic sensors",
+                "Differential drive actuation controlled through an L298N motor driver module",
+                "Embedded C++ control loop tuned for smooth turn recovery",
+                "Built as a practical hardware-software integration showcase for sustainable ag-tech"
+            ],
+            tech: ["Arduino", "Embedded C++", "Ultrasonic Sensors", "L298N Driver", "Robotics"],
+            repoUrl: "https://github.com/KMSSaymon",
+            liveUrl: null
+        },
+        {
             id: "ai-vs-real-media-detection",
             number: "02",
             title: "AI vs. Real Media Detection",
@@ -67,31 +91,6 @@ const SITE_DATA = {
                 "Visual interpretability heatmaps highlighting regions of synthetic manipulation"
             ],
             tech: ["Python", "Deep Learning", "OpenCV", "PyTorch / Keras", "Computer Vision"],
-            repoUrl: "https://github.com/KMSSaymon",
-            liveUrl: null
-        },
-
-        {
-            id: "agricultural-duck-robot",
-            number: "06",
-            title: "Autonomous Agricultural Duck Robot",
-            category: "academic",
-            categoryLabel: "Robotics & Embedded",
-            featured: false,
-            date: "2025",
-            image: "images\\Duck_robot.jpg",
-            imageAlt: "Arduino microcontroller hardware circuit and robotics sensors",
-            badge: "HARDWARE • ARDUINO",
-            summary: "An Arduino-powered field robotics prototype inspired by sustainable rice-paddy weeding concepts, integrating ultrasonic obstacle avoidance and motor control.",
-            problem: "Manual weed control and chemical herbicide usage in rice paddies are labor-intensive and ecologically harmful to local soil and water systems.",
-            solution: "Designed a low-cost hardware prototype using Arduino microcontrollers, ultrasonic ranging sensors, and L298N dual H-bridge motor drivers to navigate between crop rows.",
-            features: [
-                "Real-time obstacle detection and row navigation via HC-SR04 ultrasonic sensors",
-                "Differential drive actuation controlled through an L298N motor driver module",
-                "Embedded C++ control loop tuned for smooth turn recovery",
-                "Built as a practical hardware-software integration showcase for sustainable ag-tech"
-            ],
-            tech: ["Arduino", "Embedded C++", "Ultrasonic Sensors", "L298N Driver", "Robotics"],
             repoUrl: "https://github.com/KMSSaymon",
             liveUrl: null
         },
